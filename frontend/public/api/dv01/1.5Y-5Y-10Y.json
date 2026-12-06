@@ -1,4 +1,4 @@
 {"id":"1.5Y-5Y-10Y",
 "kind":"fly",
-"legs":[{"dv01":1.452773,"notional":156,"tenor":"1.5Y"},{"dv01":4.540107,"notional":100,"tenor":"5Y"},{"dv01":8.304311,"notional":27,"tenor":"10Y"}],
-"residual":3.161794}
+"legs":[{"dv01":1.453055,"notional":156,"tenor":"1.5Y"},{"dv01":4.543757,"notional":100,"tenor":"5Y"},{"dv01":8.317613,"notional":27,"tenor":"10Y"}],
+"residual":3.123643}
