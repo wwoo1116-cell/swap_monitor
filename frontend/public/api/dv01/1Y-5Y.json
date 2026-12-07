@@ -1,4 +1,4 @@
 {"id":"1Y-5Y",
 "kind":"spread",
-"legs":[{"dv01":0.97783,"notional":465,"tenor":"1Y"},{"dv01":4.543757,"notional":100,"tenor":"5Y"}],
-"residual":-0.315083}
+"legs":[{"dv01":0.977943,"notional":465,"tenor":"1Y"},{"dv01":4.549306,"notional":100,"tenor":"5Y"}],
+"residual":0.18712}
