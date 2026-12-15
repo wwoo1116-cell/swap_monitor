@@ -1,4 +1,4 @@
 {"id":"6M-9M-10Y",
 "kind":"fly",
-"legs":[{"dv01":0.493503,"notional":75,"tenor":"6M"},{"dv01":0.736853,"notional":100,"tenor":"9M"},{"dv01":8.397979,"notional":4,"tenor":"10Y"}],
-"residual":3.080659}
+"legs":[{"dv01":0.493503,"notional":75,"tenor":"6M"},{"dv01":0.736858,"notional":100,"tenor":"9M"},{"dv01":8.413317,"notional":4,"tenor":"10Y"}],
+"residual":3.019765}
